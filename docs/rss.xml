@@ -6,6 +6,13 @@
     <description>Updates published at framer.com/updates</description>
     <language>en</language>
     <item>
+      <title>Agents: Design Controls</title>
+      <link>https://www.framer.com/updates/agents-design-controls</link>
+      <guid>https://www.framer.com/updates/agents-design-controls</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Framer Agent now shows interactive design controls in chat when you ask for a visual change. Fine-tune spacing, colors, fonts, shadows, transitions, and more with the controls you know from the Properties panel, without leaving the chat. You can also ask the Agent for custom controls to adjust multiple layers across your page at once, keeping elements consistent.</description>
+    </item>
+    <item>
       <title>Automations, Connectors, and Slack Agent</title>
       <link>https://www.framer.com/updates/automations-connectors-slack</link>
       <guid>https://www.framer.com/updates/automations-connectors-slack</guid>
