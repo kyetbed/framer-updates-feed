@@ -6,6 +6,34 @@
     <description>Updates published at framer.com/updates</description>
     <language>en</language>
     <item>
+      <title>Workspace Skills</title>
+      <link>https://www.framer.com/updates/workspace-skills</link>
+      <guid>https://www.framer.com/updates/workspace-skills</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Introducing Workspace Skills, a new way to share Skills across every project in your workspace. Write a skill once, and the Framer Agent uses it in all your projects, so you no longer have to copy it from one project to the next. You can create skills that always apply or use them on demand, which makes them a good fit for your brand rules, design systems, tone of voice, and handoff checklists. Workspace admins and editors can add or update them from the dashboard under Workspace Settings → Skills, or you can ask the Agent to create one for you from any project.</description>
+    </item>
+    <item>
+      <title>Carousel Effect</title>
+      <link>https://www.framer.com/updates/carousel-effect</link>
+      <guid>https://www.framer.com/updates/carousel-effect</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Introducing the Carousel Effect, a new way to build carousels and slideshows directly on the canvas. Apply it to any Stack using Framer Agent or from the Effects menu to get automatic paging, snapping, drag and swipe interactions, and more. You can design your own carousel controls right on the canvas, too. Use the + button on a carousel to add ready-made controls, or turn any absolutely positioned child layer into a custom control. Built-in carousel variables and interactions let you style active states, display page information, and navigate between slides.</description>
+    </item>
+    <item>
+      <title>Agent-Friendly Comments</title>
+      <link>https://www.framer.com/updates/agent-friendly-comments</link>
+      <guid>https://www.framer.com/updates/agent-friendly-comments</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>You can now send comments to the Framer Agent. Click “Apply with agent” on a comment, and the Agent makes the change directly. Comments also work with Automations, the Slack Agent, and MCP clients. Alongside Agent support, you can add images to your comments, filter the Comments panel by branch, and choose which emails you get. Comments are more reliable too, with real-time sync and comments that follow a branch when you merge it, among other fixes.</description>
+    </item>
+    <item>
+      <title>Localization via MCP</title>
+      <link>https://www.framer.com/updates/localization-via-mcp</link>
+      <guid>https://www.framer.com/updates/localization-via-mcp</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Framer MCP now supports Localization, allowing you to translate your Framer sites using your favorite AI tools. Alongside this, we’ve significantly improved and expanded our AI-powered localization capabilities, making it easier than ever to localize your content, whether you’re working directly in Framer with the built-in Agent or using your preferred AI tool via MCP.</description>
+    </item>
+    <item>
       <title>Agents: Design Controls</title>
       <link>https://www.framer.com/updates/agents-design-controls</link>
       <guid>https://www.framer.com/updates/agents-design-controls</guid>
